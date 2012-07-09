@@ -42,7 +42,7 @@
             android:layout_height="wrap_content"
             android:layout_alignParentTop="true"
             android:layout_centerHorizontal="true"
-            android:text="Large Text"
+            android:text="@android:string/no"
             android:textAppearance="?android:attr/textAppearanceLarge" />
 
     </RelativeLayout>
