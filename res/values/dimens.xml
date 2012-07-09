@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <dimen name="bordo">10dip</dimen>
+    <dimen name="bordo">15sp</dimen>
 </resources>
