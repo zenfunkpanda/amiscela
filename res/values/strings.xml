@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="percent">percentuale</string>
+    <string name="percent">Percentuale</string>
     <string name="app_name">Miscela</string>
     <string name="benza">Benzina</string>
 
