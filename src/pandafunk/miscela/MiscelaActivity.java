@@ -40,22 +40,20 @@ public class MiscelaActivity extends Activity implements SeekBar.OnSeekBarChange
     		String tmp = editText1.getText().toString();
     		double benzina = Double.parseDouble(tmp);
     		int percentuale = seekBar1.getProgress() + 1;
-    		double millilitri = benzina*percentuale*10;
-    		double centilitri = benzina*percentuale;
+    		double grammi = benzina*percentuale*10;
     		
     		textView3.setText("Percentuale: " + percentuale);
     		
-    		DecimalFormat df = new DecimalFormat("0.00");
+    		DecimalFormat df = new DecimalFormat("0.0");
     		textView1.setText(
-    				"" + df.format(centilitri) + " cl" + "\n" +
-    				"" + df.format(millilitri) + " ml"
+    				"" + df.format(grammi) + " cc" + "\n"
     				);
     	} catch (NumberFormatException e) {
     		//
     	}
     }
     
-    // textwatcg
+    // Text Watchers
     public void beforeTextChanged(CharSequence charSequence, int i, int i1, int i2) {}
     public void onTextChanged(CharSequence charSequence, int i, int i1, int i2) {}
     public void afterTextChanged(Editable s) {
@@ -63,7 +61,7 @@ public class MiscelaActivity extends Activity implements SeekBar.OnSeekBarChange
     }
     
     
-    // seekBar Stuff
+    // Ricalcola ad ogni cambiamento della SeekBar
     public void onProgressChanged(SeekBar seekBar1, int quanto, boolean niente) {
     	calcola();
     }
