@@ -2,12 +2,12 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="pandafunk.miscela"
     android:versionCode="1"
-    android:versionName="1.0" android:installLocation="auto">
-    <uses-sdk android:minSdkVersion="8"/>
+    android:versionName="0.1" android:installLocation="auto">
+    <uses-sdk android:minSdkVersion="8" android:targetSdkVersion="8"/>
 
     <application
         android:icon="@drawable/ic_launcher"
-        android:label="@string/app_name" >
+        android:label="@string/app_name">
         <activity
             android:name=".MiscelaActivity"
             android:label="@string/app_name" >

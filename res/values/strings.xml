@@ -2,7 +2,7 @@
 <resources>
 
     <string name="percent">Percentuale</string>
-    <string name="app_name">Miscela</string>
-    <string name="benza">Benzina</string>
+    <string name="app_name">aMiscela</string>
+    <string name="benza">Benzina (litri)</string>
 
 </resources>
