@@ -1,3 +1,5 @@
+// MiscelaActivity.java is part of 'aMiscela' application
+
 package pandafunk.miscela;
 
 import android.app.Activity;
@@ -53,7 +55,7 @@ public class MiscelaActivity extends Activity implements SeekBar.OnSeekBarChange
     	}
     }
     
-    // Text Watchers
+    // Watchers cambiamenti textView
     public void beforeTextChanged(CharSequence charSequence, int i, int i1, int i2) {}
     public void onTextChanged(CharSequence charSequence, int i, int i1, int i2) {}
     public void afterTextChanged(Editable s) {
